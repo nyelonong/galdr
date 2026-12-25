@@ -1,7 +1,9 @@
 ---
 name: reviewer
-description: Independent reviewer without Edit or Write tools that galdr uses at closeout and in /galdr:review when a change needs independent review.
+description: Independent read-only reviewer for a change that writes data, adds concurrency, calls an external system or touches authentication.
 tools: Read, Grep, Glob, Bash
+model: opus
+effort: high
 permissionMode: plan
 ---
 

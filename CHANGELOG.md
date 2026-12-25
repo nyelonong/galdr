@@ -1,3 +1,21 @@
+## 3.0.0 – 2026-12-26
+
+Breaking. galdr is now text only: `mantra.md`, skills, two agents and `install.py`. It is no longer a Claude Code plugin.
+
+- Removed: the plugins `galdr` and `galdr-extras`, all their skills (`galdr`, `shape`, `prove`, `debug`, `review`, `handoff`, `go-engineering`, `senpai`), the browser review page and `SCOPE.md`.
+- [senpai](https://github.com/nyelonong/senpai) does the browser review now, and has its own skill.
+
+If you have the plugin, it gets no more updates. Remove it in Claude Code, then follow the README:
+
+```
+/plugin uninstall galdr@nyelonong
+/plugin uninstall galdr-extras@nyelonong
+/plugin marketplace remove nyelonong
+```
+
+Leave out the second line if you did not install `galdr-extras`. If you used `npx skills add`, remove the old skills with `npx skills remove`.
+To stay on the old version, use commit `4a6bd19`.
+
 ## 2.5.0 – 2026-11-25
 
 - The review gate runs the installed `senpai` binary when `command -v senpai` finds it, and the bundled Python client only when it does not. One unit or document uses one client for every gate command. Both write the same ledger format.
