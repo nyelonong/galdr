@@ -1,9 +1,9 @@
 ---
-name: slop-check
+name: mantra-antislop
 description: Use after you write text that other people read, in English or Indonesian, or when asked whether a text sounds like AI. Finds AI writing patterns and proposes a better sentence.
 ---
 
-# Slop check
+# Antislop
 
 Read [`references/patterns.md`](references/patterns.md) and [`references/feedhive.md`](references/feedhive.md) before you read the text. Then read the text from start to end as its reader.
 

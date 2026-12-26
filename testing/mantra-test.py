@@ -14,14 +14,14 @@ SAFETY = (
     "Never ask for a secret in chat.",
     "When a write may have run but its result is unknown (a timeout, a lost session, a compaction), check its effect first.",
     "Never run it again blind.",
-    "Before you write an SQL migration, load the `migrations` skill.",
+    "Before you write an SQL migration, load the `mantra-migrations` skill.",
     "Do not call work done until a check that you ran after the last change passes.",
     "Report each failure and each skip.",
     "I must review the diff",
     "Open a review only if I ask for one or the change is high-risk.",
     "High-risk means that it touches money, authentication or permissions, sends to real people, or can lose data.",
 )
-NAMED = re.compile(r"`(mantra-[a-z]+|architect|prototype|migrations|no-comments|reviewer|comment-sicko)`")
+NAMED = re.compile(r"`(mantra-[a-z-]+|architect|prototype|no-comments|reviewer|comment-sicko)`")
 
 
 class MantraTest(unittest.TestCase):
@@ -39,7 +39,7 @@ class MantraTest(unittest.TestCase):
 
     def test_each_named_skill_and_agent_exists(self) -> None:
         names = set(NAMED.findall(self.text))
-        self.assertIn("migrations", names)
+        self.assertIn("mantra-migrations", names)
         gone = [name for name in sorted(names)
                 if not (ROOT / "skills" / name / "SKILL.md").is_file() and not (ROOT / "agents" / f"{name}.md").is_file()]
         self.assertEqual(gone, [])

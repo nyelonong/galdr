@@ -1,6 +1,6 @@
 ---
 name: mantra-writing
-description: Use before you write or change text that other people read, such as a README, document, product text, store listing, message or post.
+description: Use before you write or change text that other people read, such as a README, document, product text, store listing or message.
 ---
 
 # Writing
@@ -14,9 +14,11 @@ Know who reads the text and what they do after it. Cut each sentence that does n
 3. **Use plain words.** Use no metaphor. Say what a code, an ID or a short name means where the reader meets it.
 4. **No em dash.** Write two sentences, or use a comma or a colon.
 
+For a README, read [`references/readme.md`](references/readme.md) first.
+
 ## Done
 
-- You ran the `slop-check` skill on the new text.
+- You ran the `mantra-antislop` skill on the new text.
 - You read the text from start to end as its reader, in the place where it appears.
 - Each claim in it is true today, and you know its source.
 - A search for the em dash character finds none.

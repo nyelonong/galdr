@@ -24,8 +24,9 @@ All of it is text, plus a script that links it into your agent. *Galdr* is Old N
 10. I review to understand the code, so hunt the bugs before I get there.
 
 [`mantra.md`](mantra.md) has them with the full rule after each one, and my safety rules.
-[`skills/`](skills/) has rules for code, design, product, writing and migrations. The others compare two designs, build a trial,
-make a skill that drives your app like a user, remove comments, or find AI writing.
+[`skills/`](skills/) has my own rules, and each name starts with `mantra-`: code, design, product, writing, research, films,
+social posts, migrations and AI writing. The other four compare two designs, build a trial, remove comments, or make a skill
+that drives your app like a user.
 [`agents/`](agents/) has [`reviewer`](agents/reviewer.md), which looks for bugs and does not edit, and
 [`comment-sicko`](agents/comment-sicko.md), which deletes comments that nobody needs.
 [`orchestrator.md`](orchestrator.md) is the prompt for a session that leads other agents.

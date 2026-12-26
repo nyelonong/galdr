@@ -1,9 +1,9 @@
 ---
-name: migrations
+name: mantra-migrations
 description: Use before you design a database table or write, edit or review an SQL migration.
 ---
 
-# migrations
+# Migrations
 
 ## Before you write
 

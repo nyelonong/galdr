@@ -1,3 +1,8 @@
+## 3.1.0 – 2026-12-26
+
+- New skills: `mantra-story` for films and talks, `mantra-post` for social media, and `mantra-research` for questions that need outside sources. `mantra-writing` has a guide for a README.
+- Renamed: `migrations` is `mantra-migrations`, and `slop-check` is `mantra-antislop`. Run `./install.py` again. It removes the links with the old names.
+
 ## 3.0.0 – 2026-12-26
 
 Breaking. galdr is now text only: `mantra.md`, skills, two agents and `install.py`. It is no longer a Claude Code plugin.

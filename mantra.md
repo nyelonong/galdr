@@ -22,7 +22,7 @@ The bold sentence is the mantra. The text after it is what I expect.
 - Before each push, merge or write to a cluster, find out who can see it and what it starts. Ask me first if the repository is public, also for a branch, or if it deploys, is hard to undo or reaches real people. Ask me first in each folder where a `.workbench.yaml` in it or above it has an `ask_before` list. Elsewhere you decide. A folder without that list is not a yes for the cases before it.
 - Never carry a secret, private data or a name from my work for one company into another project or a public place.
 - When a write may have run but its result is unknown (a timeout, a lost session, a compaction), check its effect first. Never run it again blind.
-- Before you write an SQL migration, load the `migrations` skill.
+- Before you write an SQL migration, load the `mantra-migrations` skill.
 - Do not call work done until a check that you ran after the last change passes. Report each failure and each skip.
 
 ## Load first
@@ -33,6 +33,9 @@ Load each one that fits before you start:
 - `mantra-design`: what a person sees on a screen.
 - `mantra-product`: what a product does.
 - `mantra-writing`: text that others read.
+- `mantra-research`: a question that needs outside sources, or a tool or repository to judge.
+- `mantra-story`: a film, animation, demo video or talk.
+- `mantra-post`: a post or reply on social media.
 
 ## Before you commit code
 
