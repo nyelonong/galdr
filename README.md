@@ -56,6 +56,5 @@ Some of the rules name senpai commands. If you do not use it, remove those lines
 ## Credits
 
 Some skills and `comment-sicko` are adapted from [pstack](https://github.com/cursor/plugins/tree/main/pstack) by Lauren Tan ([MIT](LICENSE.pstack)).
-galdr builds on ideas from [superpowers](https://github.com/obra/superpowers) and [mattpocock/skills](https://github.com/mattpocock/skills).
 The writing patterns come from [FeedHive](https://github.com/FeedHive/ai-slop-detector).
 The license is [MIT](LICENSE).
